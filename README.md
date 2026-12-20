@@ -56,6 +56,14 @@ npx serve .
 
 ## 4. Публикация на статическом хостинге
 
+**Опубликовано (20 декабря 2026 г.):**
+
+- сайт: <https://lyudmila-kireeva.github.io/ladushki-landing/>
+- репозиторий: <https://github.com/Lyudmila-Kireeva/ladushki-landing> (GitHub Pages, ветка `main`, без сборки)
+- `og:url`, `og:image`, `canonical` и `logo` в JSON-LD уже указаны на этот адрес.
+  При смене домена обновите их в `index.html` (4 места) и перезапушьте ветку `main` —
+  Pages пересоберётся автоматически.
+
 Проект полностью статический — подойдёт любой хостинг с раздачей файлов.
 
 1. Скопируйте содержимое проекта (кроме папки `screenshots/` и `docs/`, по желанию)
