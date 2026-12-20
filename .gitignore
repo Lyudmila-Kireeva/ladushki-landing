@@ -1,0 +1,6 @@
+﻿# Локальная конфигурация Netlify (не нужна для GitHub Pages)
+.netlify/
+
+# Служебные файлы Windows
+Thumbs.db
+desktop.ini
