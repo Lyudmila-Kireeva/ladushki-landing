@@ -175,6 +175,44 @@ a { color: inherit; }
 
 .logo:hover { box-shadow: var(--shadow); }
 
+/* Навигация по страницам сайта */
+.site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.site-nav { flex: 1 1 100%; }
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+}
+
+.site-nav a {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: .9375rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-decoration: none;
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover {
+  color: var(--green-dark);
+  border-bottom-color: var(--olive);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--green-deep);
+  border-bottom-color: var(--green);
+}
+
 /* ---------- Первый экран ---------- */
 .hero {
   padding-block: 24px 44px;
@@ -618,6 +656,10 @@ a { color: inherit; }
   .hero { padding-block: 36px 64px; }
 
   .logo img { width: 150px; }
+
+  .site-nav { flex: 1 1 auto; }
+  .site-nav ul { justify-content: flex-end; }
+  .site-nav a { font-size: 1rem; }
 
   .specs__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .spec { padding: 22px; }

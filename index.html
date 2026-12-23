@@ -43,15 +43,6 @@
     "logo": "https://lyudmila-kireeva.github.io/ladushki-landing/assets/images/logo.webp"
   }
   </script>
-
-  <!-- Без JavaScript раскрывающиеся блоки «Подробнее» показаны сразу -->
-  <noscript>
-    <style>
-      .mat-card__more { display: none; }
-      .mat-card__details { grid-template-rows: 1fr; }
-      .mat-card__details-clip { visibility: visible; }
-    </style>
-  </noscript>
 </head>
 
 <body id="top">
@@ -59,13 +50,21 @@
 
   <!-- Шапка -->
   <header class="site-header">
-    <div class="container">
-      <a class="logo" href="#top" aria-label="Ладушки — в начало страницы">
+    <div class="container site-header__inner">
+      <a class="logo" href="index.html" aria-label="Ладушки — на главную страницу">
         <img src="assets/images/logo-mark.webp"
              width="600" height="424"
              alt="Ладушки — большой мир маленьких открытий"
              decoding="async">
       </a>
+      <nav class="site-nav" aria-label="Разделы сайта">
+        <ul>
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="preimushchestva.html">Преимущества</a></li>
+          <li><a href="katalog.html">Каталог</a></li>
+          <li><a href="harakteristiki.html">Характеристики</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
@@ -81,7 +80,7 @@
           <p class="hero__meta">Три дизайна · Два рисунка · Размер 180 × 150 см</p>
 
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#collection" data-link="catalog">Выбрать коврик</a>
+            <a class="btn btn--primary" href="katalog.html" data-link="catalog">Выбрать коврик</a>
             <a class="btn btn--ghost" href="https://www.wildberries.ru/" data-link="marketplace" target="_blank" rel="noopener noreferrer">Перейти на Wildberries</a>
           </div>
 
@@ -99,260 +98,7 @@
       </div>
     </section>
 
-    <!-- Блок 2. Преимущества -->
-    <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
-      <div class="container">
-        <h2 id="benefits-title" class="section__title">Для любимых игр каждый день</h2>
-
-        <ul class="benefits__grid">
-          <li class="benefit">
-            <span class="benefit__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5a1 1 0 0 1 1-1h4"/><path d="M15 4h4a1 1 0 0 1 1 1v4"/><path d="M20 15v4a1 1 0 0 1-1 1h-4"/><path d="M9 20H5a1 1 0 0 1-1-1v-4"/><path d="m9 9 6 6"/><path d="m15 9-6 6"/></svg>
-            </span>
-            <h3 class="benefit__title">Больше пространства</h3>
-            <p class="benefit__text">180 × 150 см для игр и занятий.</p>
-          </li>
-
-          <li class="benefit">
-            <span class="benefit__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="11" height="14" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/><path d="M6.5 10h4M6.5 14h4"/></svg>
-            </span>
-            <h3 class="benefit__title">Два рисунка</h3>
-            <p class="benefit__text">Меняйте оформление игровой зоны.</p>
-          </li>
-
-          <li class="benefit">
-            <span class="benefit__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5z"/><path d="M3 8.5 12 13l9-4.5"/><path d="M12 13v7"/></svg>
-            </span>
-            <h3 class="benefit__title">Удобное хранение</h3>
-            <p class="benefit__text">Складная конструкция и сумка в комплекте.</p>
-          </li>
-
-          <li class="benefit">
-            <span class="benefit__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5s5.5 5.6 5.5 9.4A5.5 5.5 0 0 1 12 18.4a5.5 5.5 0 0 1-5.5-5.5C6.5 9.1 12 3.5 12 3.5Z"/><path d="M4 20.5c2-1.4 3.6-1.4 5.6 0 2-1.4 3.6-1.4 5.6 0 1.4 1 2.6 1.2 4.8.5"/></svg>
-            </span>
-            <h3 class="benefit__title">Простой уход</h3>
-            <p class="benefit__text">Протирайте мягкой влажной салфеткой.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Блок 3. Коллекция -->
-    <section class="section collection" id="collection" aria-labelledby="collection-title">
-      <div class="container">
-        <h2 id="collection-title" class="section__title">Какой мир понравится вашему малышу?</h2>
-
-        <ul class="collection__grid">
-          <li class="mat-card">
-            <img src="assets/images/mat-forest.webp"
-                 width="800" height="1067"
-                 loading="lazy" decoding="async"
-                 alt="Карточка товара: детский игровой коврик «Ладушки» Лесные друзья">
-            <div class="mat-card__body">
-              <h3 class="mat-card__title">Лесные друзья</h3>
-              <p class="mat-card__text">Добрые лесные зверята и сюжеты для маленьких сказок.</p>
-              <a class="btn btn--primary btn--block" href="https://www.wildberries.ru/" data-link="product:forest" target="_blank" rel="noopener noreferrer">Смотреть на Wildberries</a>
-              <button class="mat-card__more" type="button" id="more-forest"
-                      aria-expanded="false" aria-controls="details-forest"
-                      data-label-open="Подробнее" data-label-close="Свернуть">
-                <span class="mat-card__more-label">Подробнее</span>
-                <span class="mat-card__more-arrow" aria-hidden="true">→</span>
-              </button>
-              <div class="mat-card__details" id="details-forest" role="region" aria-labelledby="more-forest">
-                <div class="mat-card__details-clip">
-                  <div class="mat-card__details-content">
-                    <p class="mat-card__lead">Детский развивающий коврик складной «Лесные друзья»</p>
-                    <p>Детский развивающий коврик «Лесные друзья» от бренда «Ладушки» предназначен для игр на полу и совместных занятий с малышом. Подходит для организации уютной игровой зоны в детской комнате.</p>
-                    <p>На лицевой стороне изображены лесные животные, деревья и растения. Рассматривайте картинки вместе с ребёнком, знакомьтесь с обитателями леса, изучайте цвета и придумывайте сказочные истории.</p>
-                    <p>Двусторонний игровой коврик имеет размер 180 × 150 см и толщину 10 мм. Изготовлен из вспененного полиэтилена XPE, поверхность имеет рельефную текстуру. На обратной стороне расположен нежный растительный рисунок.</p>
-                    <p>Складная конструкция позволяет компактно убрать коврик после игр. Сумка для хранения входит в комплект. Для ежедневного ухода достаточно протереть поверхность мягкой влажной салфеткой.</p>
-                    <p>Игровой коврик для малышей станет частью домашнего пространства для сюжетных игр и совместного досуга. Использовать под присмотром взрослых.</p>
-
-                    <h4 class="mat-card__sub">Характеристики</h4>
-                    <dl class="mat-card__specs">
-                      <div><dt>Размер</dt><dd>180 × 150 см</dd></div>
-                      <div><dt>Толщина</dt><dd>10 мм</dd></div>
-                      <div><dt>Материал</dt><dd>XPE</dd></div>
-                      <div><dt>Тип</dt><dd>складной, двусторонний</dd></div>
-                      <div><dt>Поверхность</dt><dd>рельефная</dd></div>
-                    </dl>
-
-                    <h4 class="mat-card__sub">Комплектация</h4>
-                    <ul class="mat-card__list">
-                      <li>Игровой коврик</li>
-                      <li>Сумка для хранения</li>
-                    </ul>
-
-                    <h4 class="mat-card__sub">Уход</h4>
-                    <p>Протирать мягкой влажной салфеткой.</p>
-
-                    <p class="mat-card__slogan">«Ладушки» — большой мир маленьких открытий.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="mat-card">
-            <img src="assets/images/mat-safari.webp"
-                 width="800" height="1067"
-                 loading="lazy" decoding="async"
-                 alt="Карточка товара: детский игровой коврик «Ладушки» Маленькое сафари">
-            <div class="mat-card__body">
-              <h3 class="mat-card__title">Маленькое сафари</h3>
-              <p class="mat-card__text">Знакомство с животными и приключения в мире саванны.</p>
-              <a class="btn btn--primary btn--block" href="https://www.wildberries.ru/" data-link="product:safari" target="_blank" rel="noopener noreferrer">Смотреть на Wildberries</a>
-              <button class="mat-card__more" type="button" id="more-safari"
-                      aria-expanded="false" aria-controls="details-safari"
-                      data-label-open="Подробнее" data-label-close="Свернуть">
-                <span class="mat-card__more-label">Подробнее</span>
-                <span class="mat-card__more-arrow" aria-hidden="true">→</span>
-              </button>
-              <div class="mat-card__details" id="details-safari" role="region" aria-labelledby="more-safari">
-                <div class="mat-card__details-clip">
-                  <div class="mat-card__details-content">
-                    <p class="mat-card__lead">Детский развивающий коврик складной «Маленькое сафари»</p>
-                    <p>Детский развивающий коврик «Маленькое сафари» от бренда «Ладушки» поможет организовать просторную игровую зону для малыша дома.</p>
-                    <p>На лицевой стороне изображены жираф, слон, лев и зебра. Вместе с ребёнком можно знакомиться с животными, рассматривать картинки, изучать цвета и придумывать истории о путешествиях по саванне.</p>
-                    <p>Двусторонний игровой коврик размером 180 × 150 см изготовлен из материала XPE. Толщина составляет 10 мм. Рельефная поверхность и тематический рисунок дополняют пространство детской комнаты. Обратная сторона оформлена спокойным растительным узором.</p>
-                    <p>Складной детский коврик удобно убирать после занятий и хранить в сумке, которая входит в комплект. Для ухода используйте мягкую влажную салфетку.</p>
-                    <p>Игровой коврик на пол подходит для сюжетных игр с игрушками и совместных занятий родителей с малышом. Использовать под присмотром взрослых.</p>
-
-                    <h4 class="mat-card__sub">Характеристики</h4>
-                    <dl class="mat-card__specs">
-                      <div><dt>Размер</dt><dd>180 × 150 см</dd></div>
-                      <div><dt>Толщина</dt><dd>10 мм</dd></div>
-                      <div><dt>Материал</dt><dd>XPE</dd></div>
-                      <div><dt>Тип</dt><dd>складной, двусторонний</dd></div>
-                      <div><dt>Поверхность</dt><dd>рельефная</dd></div>
-                    </dl>
-
-                    <h4 class="mat-card__sub">Комплектация</h4>
-                    <ul class="mat-card__list">
-                      <li>Игровой коврик</li>
-                      <li>Сумка для хранения</li>
-                    </ul>
-
-                    <h4 class="mat-card__sub">Уход</h4>
-                    <p>Протирать мягкой влажной салфеткой.</p>
-
-                    <p class="mat-card__slogan">«Ладушки» — большой мир маленьких открытий.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="mat-card">
-            <img src="assets/images/mat-city.webp"
-                 width="800" height="1067"
-                 loading="lazy" decoding="async"
-                 alt="Карточка товара: детский игровой коврик «Ладушки» Игровой городок">
-            <div class="mat-card__body">
-              <h3 class="mat-card__title">Игровой городок</h3>
-              <p class="mat-card__text">Дороги, машинки и домики для увлекательных сюжетных игр.</p>
-              <a class="btn btn--primary btn--block" href="https://www.wildberries.ru/" data-link="product:city" target="_blank" rel="noopener noreferrer">Смотреть на Wildberries</a>
-              <button class="mat-card__more" type="button" id="more-city"
-                      aria-expanded="false" aria-controls="details-city"
-                      data-label-open="Подробнее" data-label-close="Свернуть">
-                <span class="mat-card__more-label">Подробнее</span>
-                <span class="mat-card__more-arrow" aria-hidden="true">→</span>
-              </button>
-              <div class="mat-card__details" id="details-city" role="region" aria-labelledby="more-city">
-                <div class="mat-card__details-clip">
-                  <div class="mat-card__details-content">
-                    <p class="mat-card__lead">Детский развивающий коврик складной «Игровой городок»</p>
-                    <p>Детский развивающий коврик «Игровой городок» от бренда «Ладушки» предназначен для сюжетных игр с машинками, кубиками и любимыми игрушками.</p>
-                    <p>На лицевой стороне изображены дороги, транспорт, домики, деревья и городские объекты. Вместе с малышом можно придумывать маршруты, знакомиться с транспортом и разыгрывать различные игровые ситуации.</p>
-                    <p>Двусторонний игровой коврик на пол имеет размер 180 × 150 см и толщину 10 мм. Изготовлен из вспененного полиэтилена XPE. Поверхность имеет рельефную текстуру, а обратная сторона оформлена нежным растительным рисунком.</p>
-                    <p>Складная конструкция позволяет компактно хранить коврик после игр. В комплект входит сумка для хранения. Поверхность можно очищать мягкой влажной салфеткой.</p>
-                    <p>Коврик с дорогами и машинками поможет организовать игровое пространство в детской комнате. Использовать под присмотром взрослых.</p>
-
-                    <h4 class="mat-card__sub">Характеристики</h4>
-                    <dl class="mat-card__specs">
-                      <div><dt>Размер</dt><dd>180 × 150 см</dd></div>
-                      <div><dt>Толщина</dt><dd>10 мм</dd></div>
-                      <div><dt>Материал</dt><dd>XPE</dd></div>
-                      <div><dt>Тип</dt><dd>складной, двусторонний</dd></div>
-                      <div><dt>Поверхность</dt><dd>рельефная</dd></div>
-                    </dl>
-
-                    <h4 class="mat-card__sub">Комплектация</h4>
-                    <ul class="mat-card__list">
-                      <li>Игровой коврик</li>
-                      <li>Сумка для хранения</li>
-                    </ul>
-
-                    <h4 class="mat-card__sub">Уход</h4>
-                    <p>Протирать мягкой влажной салфеткой.</p>
-
-                    <p class="mat-card__slogan">«Ладушки» — большой мир маленьких открытий.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-        </ul>
-
-        <p class="demo-note demo-note--center">Демонстрационные ссылки: карточки товаров на Wildberries ещё не добавлены, поэтому переходы ведут на главную страницу маркетплейса.</p>
-      </div>
-    </section>
-
-    <!-- Блок 4. Характеристики -->
-    <section class="section specs" id="specs" aria-labelledby="specs-title">
-      <div class="container">
-        <h2 id="specs-title" class="section__title">Продуманные детали</h2>
-
-        <ul class="specs__grid">
-          <li class="spec">
-            <span class="spec__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V5a1 1 0 0 1 1-1h4"/><path d="M15 4h4a1 1 0 0 1 1 1v4"/><path d="M20 15v4a1 1 0 0 1-1 1h-4"/><path d="M9 20H5a1 1 0 0 1-1-1v-4"/></svg>
-            </span>
-            <p class="spec__text">180 × 150 см — размер</p>
-          </li>
-
-          <li class="spec">
-            <span class="spec__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg>
-            </span>
-            <p class="spec__text">10 мм — толщина</p>
-          </li>
-
-          <li class="spec">
-            <span class="spec__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6.5v5c0 4.6 3.2 8.4 8 9.5 4.8-1.1 8-4.9 8-9.5v-5z"/><path d="m9 12 2 2 4-4"/></svg>
-            </span>
-            <p class="spec__text">XPE — материал</p>
-          </li>
-
-          <li class="spec">
-            <span class="spec__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 13c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg>
-            </span>
-            <p class="spec__text">Рельефная поверхность</p>
-          </li>
-
-          <li class="spec">
-            <span class="spec__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="13" rx="2"/><path d="M8 21h10a3 3 0 0 0 3-3V8"/></svg>
-            </span>
-            <p class="spec__text">Двусторонний рисунок</p>
-          </li>
-
-          <li class="spec">
-            <span class="spec__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
-            </span>
-            <p class="spec__text">Сумка для хранения в комплекте</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Блок 5. Заключительный экран -->
+    <!-- Заключительный блок -->
     <section class="section final" id="final" aria-labelledby="final-title">
       <div class="container">
         <div class="final__panel">
